@@ -1,0 +1,116 @@
+.onboarding-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #F5E6D3 0%, #E8D5B7 100%);
+}
+
+.onboarding-box {
+  background: #FFF8F0;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 10px 40px rgba(92, 64, 51, 0.15);
+  max-width: 520px;
+  width: 100%;
+  border: 2px solid #D4A574;
+}
+
+.onboarding-emoji {
+  font-size: 80px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.onboarding-box h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #5C4033;
+  font-size: 24px;
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.options button {
+  padding: 20px;
+  background: #F5E6D3;
+  border: 2px solid #D4A574;
+  border-radius: 14px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+  color: #5C4033;
+  font-weight: 500;
+}
+
+.options button:hover {
+  background: #D4A574;
+  color: #FFF8F0;
+  border-color: #8B6F47;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(139, 111, 71, 0.3);
+}
+
+.options button.selected {
+  background: #8B6F47;
+  color: #FFF8F0;
+  border-color: #5C4033;
+  transform: scale(1.02);
+  box-shadow: 0 4px 15px rgba(139, 111, 71, 0.4);
+}
+
+.next-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #8B6F47 0%, #D4A574 100%);
+  color: #FFF8F0;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.next-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.next-btn:not(:disabled):hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(139, 111, 71, 0.4);
+}
+
+.buttons-row {
+  display: flex;
+  gap: 10px;
+}
+
+.back-btn {
+  flex: 1;
+  padding: 15px;
+  background: #F5E6D3;
+  color: #5C4033;
+  border: 2px solid #D4A574;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.back-btn:hover {
+  background: #E8D5B7;
+}
+
+.buttons-row .next-btn {
+  flex: 2;
+}
